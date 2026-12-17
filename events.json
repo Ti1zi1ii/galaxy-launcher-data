@@ -863,14 +863,15 @@
       ],
       "news": [],
       "background": "https://github.com/Ti1zi1ii/galaxy-launcher-data/releases/download/ev-chota-craft-2-d20d72/background-071f9eef965dd9fac2596cdca83cc4492e19e50e.jpg",
-      "icon": "",
+      "icon": "https://github.com/Ti1zi1ii/galaxy-launcher-data/releases/download/ev-chota-craft-2-d20d72/icon-abd0b4ce87ee6fb278be7cab284995d15f5c3d47.png",
       "order": 4,
       "filesVersion": 0,
       "files": [],
       "releaseTag": "ev-chota-craft-2-d20d72",
       "createdAt": "2026-12-17T23:33:29.702Z",
       "backgroundAsset": "background-071f9eef965dd9fac2596cdca83cc4492e19e50e.jpg",
-      "updatedAt": "2026-12-17T23:37:06.798Z"
+      "updatedAt": "2026-12-17T23:37:06.798Z",
+      "iconAsset": "icon-abd0b4ce87ee6fb278be7cab284995d15f5c3d47.png"
     }
   ]
 }
