@@ -865,8 +865,147 @@
       "background": "https://github.com/Ti1zi1ii/galaxy-launcher-data/releases/download/ev-chota-craft-2-d20d72/background-071f9eef965dd9fac2596cdca83cc4492e19e50e.jpg",
       "icon": "https://github.com/Ti1zi1ii/galaxy-launcher-data/releases/download/ev-chota-craft-2-d20d72/icon-6d91c3a8d752c33aa691e69c346acdb1c48926ea.png",
       "order": 4,
-      "filesVersion": 0,
-      "files": [],
+      "filesVersion": 1,
+      "files": [
+        {
+          "path": "mods/appleskin-fabric-mc26.1.2-3.0.10.jar",
+          "sha1": "8100276373646b6740bf20be59e9d8ed7ba24579",
+          "size": 181584,
+          "asset": "8100276373646b6740bf20be59e9d8ed7ba24579.jar"
+        },
+        {
+          "path": "mods/BadOptimizations-3.0.1-26.1-4.jar",
+          "sha1": "709abbafb29a26a1e5672c286e0bcd27df046e28",
+          "size": 76190,
+          "asset": "709abbafb29a26a1e5672c286e0bcd27df046e28.jar"
+        },
+        {
+          "path": "mods/balm-fabric-26.1-26.1.0.6.jar",
+          "sha1": "2636c42d89f9b6fd352384c9d3361b6756e9e71a",
+          "size": 879238,
+          "asset": "2636c42d89f9b6fd352384c9d3361b6756e9e71a.jar"
+        },
+        {
+          "path": "mods/chat_heads-1.3.3-fabric-26.1.jar",
+          "sha1": "5f27dbbd4294dcf7fad1fb9528ea69031821f6f9",
+          "size": 98565,
+          "asset": "5f27dbbd4294dcf7fad1fb9528ea69031821f6f9.jar"
+        },
+        {
+          "path": "mods/Chunky-Fabric-1.5.66.jar",
+          "sha1": "f78eca46c3882ee637d3ba3982da217776f55fc7",
+          "size": 442176,
+          "asset": "f78eca46c3882ee637d3ba3982da217776f55fc7.jar"
+        },
+        {
+          "path": "mods/cloth-config-26.1.154.jar",
+          "sha1": "832f9047bc4af13587709c74f7c37e1c8579d1eb",
+          "size": 1135373,
+          "asset": "832f9047bc4af13587709c74f7c37e1c8579d1eb.jar"
+        },
+        {
+          "path": "mods/Clumps-fabric-26.1-26.1.0.2.jar",
+          "sha1": "a5504f821ecb9ab0abd1a0ee873887555aabe711",
+          "size": 19956,
+          "asset": "a5504f821ecb9ab0abd1a0ee873887555aabe711.jar"
+        },
+        {
+          "path": "mods/CustomSkinLoader_Universal-15.1.jar",
+          "sha1": "324e6921ecd576e44875981466e7f22170b6541a",
+          "size": 222917,
+          "asset": "324e6921ecd576e44875981466e7f22170b6541a.jar"
+        },
+        {
+          "path": "mods/entityculling-fabric-1.12.2-mc26.1.jar",
+          "sha1": "9fb0383852907663ffc86a5d3aae02a19508d5bf",
+          "size": 1521064,
+          "asset": "9fb0383852907663ffc86a5d3aae02a19508d5bf.jar"
+        },
+        {
+          "path": "mods/fabric-api-0.155.4+26.1.2.jar",
+          "sha1": "97b27a2b3fb487deec7388d17ad33ee9f62b3c7e",
+          "size": 2521383,
+          "asset": "97b27a2b3fb487deec7388d17ad33ee9f62b3c7e.jar"
+        },
+        {
+          "path": "mods/fabric-carpet-26.1+v260402.jar",
+          "sha1": "f786a53c97e7caaa5b34c94309e79ed1201c0114",
+          "size": 1535777,
+          "asset": "f786a53c97e7caaa5b34c94309e79ed1201c0114.jar"
+        },
+        {
+          "path": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+          "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
+          "size": 8344584,
+          "asset": "0f6486d270a42d8004139b593fee2367756a3b2b.jar"
+        },
+        {
+          "path": "mods/fast-ip-ping-v1.0.12-mc26.1.2.jar",
+          "sha1": "1574649c322de9461fcd97289ca5564bc87d6e11",
+          "size": 11321,
+          "asset": "1574649c322de9461fcd97289ca5564bc87d6e11.jar"
+        },
+        {
+          "path": "mods/fastquit-3.1.4+mc26.1.x.jar",
+          "sha1": "51efa22cfe15e4068167cc96da430496afa3ab7e",
+          "size": 61514,
+          "asset": "51efa22cfe15e4068167cc96da430496afa3ab7e.jar"
+        },
+        {
+          "path": "mods/ferritecore-9.0.0-fabric.jar",
+          "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc",
+          "size": 72677,
+          "asset": "eac76ff0f3753422c61b2c44487d0d195d88d4bc.jar"
+        },
+        {
+          "path": "mods/Flashback-0.43.6-for-MC26.1.jar",
+          "sha1": "9cb764687994ef8c7537586e20de804ee848936f",
+          "size": 201206504,
+          "asset": "9cb764687994ef8c7537586e20de804ee848936f.jar"
+        },
+        {
+          "path": "mods/inventoryessentials-fabric-26.1-26.1.0.2.jar",
+          "sha1": "55d4e7131847195c52542173d81342d9883f8c61",
+          "size": 184270,
+          "asset": "55d4e7131847195c52542173d81342d9883f8c61.jar"
+        },
+        {
+          "path": "mods/lithium-fabric-0.24.7+mc26.1.2.jar",
+          "sha1": "7959f418969ee8bfe50c0f21f352ed08b382f133",
+          "size": 912821,
+          "asset": "7959f418969ee8bfe50c0f21f352ed08b382f133.jar"
+        },
+        {
+          "path": "mods/sodium-fabric-0.8.9+mc26.1.1.jar",
+          "sha1": "48b949ec71365788dfd4e89d489f7abd504aa709",
+          "size": 1810286,
+          "asset": "48b949ec71365788dfd4e89d489f7abd504aa709.jar"
+        },
+        {
+          "path": "mods/voicechat-fabric-2.6.22+26.1.2.jar",
+          "sha1": "6fc0c5a5e302828306019df148bdf157ea2007b4",
+          "size": 5526001,
+          "asset": "6fc0c5a5e302828306019df148bdf157ea2007b4.jar"
+        },
+        {
+          "path": "mods/worldedit-mod-7.4.3.jar",
+          "sha1": "87dc85780868e38885d188a60fc7f9f7d8be5277",
+          "size": 5215216,
+          "asset": "87dc85780868e38885d188a60fc7f9f7d8be5277.jar"
+        },
+        {
+          "path": "mods/yet_another_config_lib_v3-3.9.7+26.1-fabric.jar",
+          "sha1": "ccb1503a786d833901ace18322b7b6c89d24c7cb",
+          "size": 1124837,
+          "asset": "ccb1503a786d833901ace18322b7b6c89d24c7cb.jar"
+        },
+        {
+          "path": "mods/zoomify-2.17.1+mc26.1.2-universal.jar",
+          "sha1": "ff8d8ac4a5d7513a9b090d8556fb26a497a61d17",
+          "size": 580267,
+          "asset": "ff8d8ac4a5d7513a9b090d8556fb26a497a61d17.jar"
+        }
+      ],
       "releaseTag": "ev-chota-craft-2-d20d72",
       "createdAt": "2026-12-17T23:33:29.702Z",
       "backgroundAsset": "background-071f9eef965dd9fac2596cdca83cc4492e19e50e.jpg",
