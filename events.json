@@ -842,6 +842,33 @@
       "iconAsset": "icon-058541d47339fb6a32c748fb0e38c197370ff203.png",
       "backgroundAsset": "background-76d6e28d3a30a31284769cadde0eec4e2ca87f56.jpg",
       "updatedAt": "2026-11-11T22:32:51.993Z"
+    },
+    {
+      "id": "chota-craft-2-d20d72",
+      "name": "Chota Craft 2",
+      "tag": "Solo invitados",
+      "description": "",
+      "mcVersion": "1.20.1",
+      "loader": "forge",
+      "loaderVersion": "",
+      "serverHost": "",
+      "serverPort": 25565,
+      "access": "invite",
+      "invited": [],
+      "visible": true,
+      "status": "activo",
+      "recommendedRamMB": 6144,
+      "strictFolders": [
+        "mods"
+      ],
+      "news": [],
+      "background": "",
+      "icon": "",
+      "order": 4,
+      "filesVersion": 0,
+      "files": [],
+      "releaseTag": "ev-chota-craft-2-d20d72",
+      "createdAt": "2026-12-17T23:33:29.702Z"
     }
   ]
 }
