@@ -848,8 +848,8 @@
       "name": "Chota Craft 2",
       "tag": "Solo invitados",
       "description": "",
-      "mcVersion": "1.20.1",
-      "loader": "forge",
+      "mcVersion": "26.1",
+      "loader": "fabric",
       "loaderVersion": "",
       "serverHost": "",
       "serverPort": 25565,
@@ -870,7 +870,7 @@
       "releaseTag": "ev-chota-craft-2-d20d72",
       "createdAt": "2026-12-17T23:33:29.702Z",
       "backgroundAsset": "background-071f9eef965dd9fac2596cdca83cc4492e19e50e.jpg",
-      "updatedAt": "2026-12-17T23:37:06.798Z",
+      "updatedAt": "2026-12-17T23:38:04.345Z",
       "iconAsset": "icon-abd0b4ce87ee6fb278be7cab284995d15f5c3d47.png"
     }
   ]
