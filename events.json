@@ -865,7 +865,7 @@
       "background": "https://github.com/Ti1zi1ii/galaxy-launcher-data/releases/download/ev-chota-craft-2-d20d72/background-071f9eef965dd9fac2596cdca83cc4492e19e50e.jpg",
       "icon": "https://github.com/Ti1zi1ii/galaxy-launcher-data/releases/download/ev-chota-craft-2-d20d72/icon-6d91c3a8d752c33aa691e69c346acdb1c48926ea.png",
       "order": 4,
-      "filesVersion": 6,
+      "filesVersion": 7,
       "files": [
         {
           "path": "mods/appleskin-fabric-mc26.1.2-3.0.10.jar",
@@ -911,9 +911,9 @@
         },
         {
           "path": "mods/cinematicmemories-1.0.0.jar",
-          "sha1": "9d36c5d7e48a4bf02ff2682ff10e99910857369a",
-          "size": 6315937,
-          "asset": "9d36c5d7e48a4bf02ff2682ff10e99910857369a.jar"
+          "sha1": "d64372d4da03eea73a240db01116c7408411aadd",
+          "size": 6316042,
+          "asset": "d64372d4da03eea73a240db01116c7408411aadd.jar"
         },
         {
           "path": "mods/cloth-config-26.1.154.jar",
