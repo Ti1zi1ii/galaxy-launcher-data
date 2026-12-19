@@ -865,7 +865,7 @@
       "background": "https://github.com/Ti1zi1ii/galaxy-launcher-data/releases/download/ev-chota-craft-2-d20d72/background-071f9eef965dd9fac2596cdca83cc4492e19e50e.jpg",
       "icon": "https://github.com/Ti1zi1ii/galaxy-launcher-data/releases/download/ev-chota-craft-2-d20d72/icon-6d91c3a8d752c33aa691e69c346acdb1c48926ea.png",
       "order": 4,
-      "filesVersion": 14,
+      "filesVersion": 15,
       "files": [
         {
           "path": "mods/appleskin-fabric-mc26.1.2-3.0.10.jar",
@@ -917,9 +917,9 @@
         },
         {
           "path": "mods/clancore-1.0.0.jar",
-          "sha1": "e44fff54dfffd786cfe4dadafbaf3aa1cd1aaea3",
-          "size": 168567,
-          "asset": "e44fff54dfffd786cfe4dadafbaf3aa1cd1aaea3.jar"
+          "sha1": "315082930b375f43dbf0c1e22765dbac19c0c4ea",
+          "size": 169387,
+          "asset": "315082930b375f43dbf0c1e22765dbac19c0c4ea.jar"
         },
         {
           "path": "mods/cloth-config-26.1.154.jar",
