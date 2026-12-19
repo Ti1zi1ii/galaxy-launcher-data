@@ -865,7 +865,7 @@
       "background": "https://github.com/Ti1zi1ii/galaxy-launcher-data/releases/download/ev-chota-craft-2-d20d72/background-071f9eef965dd9fac2596cdca83cc4492e19e50e.jpg",
       "icon": "https://github.com/Ti1zi1ii/galaxy-launcher-data/releases/download/ev-chota-craft-2-d20d72/icon-6d91c3a8d752c33aa691e69c346acdb1c48926ea.png",
       "order": 4,
-      "filesVersion": 10,
+      "filesVersion": 11,
       "files": [
         {
           "path": "mods/appleskin-fabric-mc26.1.2-3.0.10.jar",
